@@ -19,6 +19,12 @@ A refreshed Rockbox theme for iPod Classic / Video 5th Gen (320×240), combining
    - `fonts/` (required `.fnt` files)
 2. On the iPod, go to **Settings → Theme Settings → Browse Themes** and select **RE_BONE**.
 
+## Screenshots
+
+| Main Menu | Now Playing (WPS) | Charging |
+| :---: | :---: | :---: |
+| ![Main Menu](screenshots/main_menu.png) | ![Now Playing](screenshots/wps.png) | ![USB Connected](screenshots/charge.png) |
+
 ## Credits & License
 Licensed under **CC-BY-SA 3.0** (`http://creativecommons.org/licenses/by-sa/3.0/`).
 
