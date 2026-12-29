@@ -2,7 +2,7 @@
 A refreshed theme for iPod Classic (320x240) for bold menus and modern player.
 
 ## Read-me
-A refreshed Rockbox theme for iPod Classic / Video 5th Gen (320×240), combining bold minimalist menus with a modern Now Playing screen.
+A refreshed Rockbox theme for iPod Classic / Video (320×240), combining bold minimalist menus with a modern Now Playing screen.
 
 ## Features
 - **SBS (Menus & Quick Screen):** Adapted from *BACKBONE* — ProFont header, folder-title/clock alternation, hold indicator, battery percentage, play/pause/stop status icon, and custom USB screen.
@@ -21,7 +21,7 @@ A refreshed Rockbox theme for iPod Classic / Video 5th Gen (320×240), combining
 
 ## Screenshots
 
-| Main Menu | Now Playing (WPS) | Charging |
+| Main Menu | Now Playing (WPS) | USB |
 | :---: | :---: | :---: |
 | ![Main Menu](screenshots/main_menu.png) | ![Now Playing](screenshots/wps.png) | ![USB Connected](screenshots/charge.png) |
 
